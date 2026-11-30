@@ -5,6 +5,7 @@
 @{
 	var summary =
 		from j in Model.Journeys
+		where j.Rate > 0
 		group j by j.Car into g
 		orderby g.Key
 		select new
@@ -55,16 +56,14 @@
 		<tbody>
 			@foreach (var s in summary)
 			{
-				var rates = s.Journeys.Select(j => j.Rate).OrderBy(r => r).Distinct().ToList();
+				var rates = s.Journeys
+						.Select(j => j.Rate)
+						.OrderBy(r => r)
+						.Distinct()
+						.ToList();
 
 				@foreach (var r in rates)
 				{
-					// don't show zero-rated journeys (recorded for tax purposes but not to be claimed)
-					if(r == 0)
-					{
-						continue;
-					}
-
 					var first = rates.IndexOf(r) == 0;
 
 					var distance = s.Journeys.Where(j => j.Rate == r).Sum(j => j.Distance);
@@ -109,7 +108,7 @@
 			</tr>
 		</thead>
 		<tbody>
-			@foreach (var j in Model.Journeys)
+			@foreach (var j in Model.Journeys.Where(j => j.Rate > 0))
 			{
 				var css = j.Distance is null ? "table-danger" : string.Empty;
 				var mileage = j.Start + (j.Distance is null ? " - incomplete" : $" - {j.End} ({j.Distance})");
