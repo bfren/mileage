@@ -28,8 +28,8 @@ internal sealed record class UpdateCarCommand(
 	public UpdateCarCommand(CarId carId, SaveCarQuery query) : this(
 		Id: carId,
 		Version: query.Version,
-		Description: query.Description,
-		NumberPlate: query.NumberPlate,
+		Description: query.Description.Trim(),
+		NumberPlate: query.NumberPlate?.Trim(),
 		IsDisabled: query.IsDisabled
 	)
 	{ }
