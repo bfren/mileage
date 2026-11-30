@@ -3,19 +3,19 @@
   "defaultProvider": "cdnjs",
   "libraries": [
     {
-      "library": "bootstrap@5.3.8",
+      "library": "bootstrap@5.3.9",
       "destination": "wwwroot/lib/bootstrap"
     },
     {
-      "library": "bootstrap-datepicker@1.10.0",
+      "library": "bootstrap-datepicker@1.10.1",
       "destination": "wwwroot/lib/bootstrap-datepicker"
     },
     {
-      "library": "font-awesome@7.0.1",
+      "library": "font-awesome@7.3.1",
       "destination": "wwwroot/lib/font-awesome"
     },
     {
-      "library": "jquery@3.7.1",
+      "library": "jquery@3.8.0",
       "destination": "wwwroot/lib/jquery"
     }
   ]
