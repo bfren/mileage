@@ -37,8 +37,8 @@ internal sealed class CreateCarHandler : QueryHandler<CreateCarQuery, CarId>
 			.CreateAsync(new()
 			{
 				UserId = query.UserId,
-				Description = query.Description,
-				NumberPlate = query.NumberPlate
+				Description = query.Description.Trim(),
+				NumberPlate = query.NumberPlate?.Trim()
 			});
 	}
 }
