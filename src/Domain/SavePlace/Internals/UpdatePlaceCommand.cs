@@ -28,8 +28,8 @@ internal sealed record class UpdatePlaceCommand(
 	public UpdatePlaceCommand(PlaceId placeId, SavePlaceQuery query) : this(
 		Id: placeId,
 		Version: query.Version,
-		Description: query.Description,
-		Postcode: query.Postcode,
+		Description: query.Description.Trim(),
+		Postcode: query.Postcode?.Trim(),
 		IsDisabled: query.IsDisabled
 	)
 	{ }

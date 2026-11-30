@@ -37,8 +37,8 @@ internal sealed class CreatePlaceHandler : QueryHandler<CreatePlaceQuery, PlaceI
 			.CreateAsync(new()
 			{
 				UserId = query.UserId,
-				Description = query.Description,
-				Postcode = query.Postcode
+				Description = query.Description.Trim(),
+				Postcode = query.Postcode?.Trim()
 			});
 	}
 }
