@@ -59,6 +59,12 @@
 
 				@foreach (var r in rates)
 				{
+					// don't show zero-rated journeys (recorded for tax purposes but not to be claimed)
+					if(r == 0)
+					{
+						continue;
+					}
+
 					var first = rates.IndexOf(r) == 0;
 
 					var distance = s.Journeys.Where(j => j.Rate == r).Sum(j => j.Distance);
