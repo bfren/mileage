@@ -25,9 +25,9 @@
   <!-- Common Packages -->
   <ItemGroup>
     <PackageReference Include="Wrap" />
-    <Using Include="Wrap"/>
-    <Using Include="Wrap.Extensions"/>
-    <Using Include="Wrap.Linq"/>
+    <Using Include="Wrap" />
+    <Using Include="Wrap.Extensions" />
+    <Using Include="Wrap.Linq" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Domain\Domain.csproj" />

@@ -20,9 +20,9 @@
   <!-- Common Packages -->
   <ItemGroup>
     <PackageReference Include="Wrap" />
-    <Using Include="Wrap"/>
-    <Using Include="Wrap.Extensions"/>
-    <Using Include="Wrap.Linq"/>
+    <Using Include="Wrap" />
+    <Using Include="Wrap.Extensions" />
+    <Using Include="Wrap.Linq" />
   </ItemGroup>
 
   <!-- Enable Internal Testing -->
@@ -51,8 +51,8 @@
 
   <!-- Import Files -->
   <ItemGroup Label="Files" Condition="'$(Configuration)'=='Release'">
-    <None Include="$(LicencePath)" Pack="true" PackagePath="/"/>
-    <None Include="$(ReadmePath)" Pack="true" PackagePath="/"/>
+    <None Include="$(LicencePath)" Pack="true" PackagePath="/" />
+    <None Include="$(ReadmePath)" Pack="true" PackagePath="/" />
   </ItemGroup>
 
   <!-- Get Version -->
