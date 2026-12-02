@@ -8,6 +8,11 @@
     <Nullable>enable</Nullable>
     <AssemblyName>Mileage.$(MSBuildProjectName.Replace(" ", "_"))</AssemblyName>
     <RootNamespace>Mileage.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <!-- pinned, so a newer SDK can't add rules that fail CI; raise it with the target framework -->
+    <AnalysisLevel>10.0-recommended</AnalysisLevel>
+    <!-- GitHub Actions sets CI=true, so CI fails on any warning; run dotnet build -warnaserror to match it locally -->
+    <TreatWarningsAsErrors Condition="'$(CI)' == 'true'">true</TreatWarningsAsErrors>
   </PropertyGroup>
 
   <!-- Common Packages -->
@@ -65,7 +70,7 @@
   </PropertyGroup>
 
   <!-- Documentation -->
-  <PropertyGroup Label="Documentation" Condition="'$(Configuration)'=='Release'">
+  <PropertyGroup Label="Documentation">
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
