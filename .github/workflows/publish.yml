@@ -72,6 +72,7 @@ jobs:
       run: |
         dotnet publish apps/WebApp/WebApp.csproj \
           --configuration Release \
+          --framework net10.0 \
           --runtime linux-musl-x64 \
           --output ./publish \
           --no-self-contained
