@@ -10,21 +10,6 @@ The shared bfren .NET rules come from the `dotnet` plugin in [bfren/dotnet](http
 
 - Everything targets **net10.0**, built with the .NET 11 SDK pinned in `global.json`. `AnalysisLevel` is `10.0-recommended`: raise it with the target framework.
 
-## Project Structure
-
-```
-/src/
-  ├── Domain/                          # One folder per command or query (e.g. GetCar: query, handler, model)
-  ├── Persistence/                     # Entities, tables, repositories, migrations (Simple.Migrations)
-  ├── Persistence.Common/              # Shared persistence types and functions
-  └── Persistence.Clients.PostgreSql/  # PostgreSQL client
-/apps/
-  ├── WebApp/                          # Razor Pages web app, published as the Docker image
-  └── ConsoleApp/                      # Console app for trying things out
-/tests/
-  └── Tests.Domain/                    # One folder per Domain command or query
-```
-
 ## Configuration and secrets
 
 - Jeebs reads `jeebsconfig.json` and `jeebsconfig.Production.json`. Secrets go in `jeebsconfig-secrets*.json`, which are gitignored and copied to the output only when they exist, so a clean clone builds and tests without them.
