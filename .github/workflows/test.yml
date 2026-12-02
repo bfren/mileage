@@ -17,5 +17,5 @@ jobs:
         10.0.x
         11.0.x
       name: Mileage
-      style: false # the build enforces style (EnforceCodeStyleInBuild), and dotnet format cannot see generated code
+      style: false # the build enforces style (EnforceCodeStyleInBuild)
     secrets: inherit
