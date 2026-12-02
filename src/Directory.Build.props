@@ -62,7 +62,7 @@
   <PropertyGroup Label="Package">
     <Authors>bfren</Authors>
     <Company>bfren.dev</Company>
-    <Copyright>Copyright © bfren.dev $([System.DateTime]::Now.ToString(yyyy))</Copyright>
+    <Copyright>Copyright © bfren.dev 2022-$([System.DateTime]::Now.ToString(yyyy))</Copyright>
     <Version>$(MileageVersion)</Version>
     <Description>$(MSBuildProjectName) library</Description>
     <RepositoryUrl>https://github.com/bfren/mileage</RepositoryUrl>
