@@ -1,13 +1,18 @@
 {
-	"folders": [
-		{
-			"path": "."
-		}
-	],
-	"settings": {
-		"files.exclude": {
-			"**/.git": true,
-			"**/.vs": true
-		}
-	}
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "dotnet.defaultSolution": "Mileage.slnx",
+        "editor.formatOnSave": true,
+        "files.exclude": {
+            "**/.git": true,
+            "**/.vs": true
+        },
+        "[csharp]": {
+            "editor.defaultFormatter": "ms-dotnettools.csharp"
+        }
+    }
 }

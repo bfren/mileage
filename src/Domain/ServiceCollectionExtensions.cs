@@ -1,4 +1,4 @@
-// Mileage Tracker
+// Mileage: Journey Tracker
 // Copyright (c) bfren - licensed under https://mit.bfren.dev/2022
 
 using Jeebs.Auth.Data;

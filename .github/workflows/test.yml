@@ -1,19 +1,21 @@
 name: Test
 
 on:
-  push:
-    branches-ignore:
-      - 'main'
-    tags-ignore:
-      - '**'
+  pull_request: # tests the merge result, for any base branch so stacked PRs are tested too
   workflow_dispatch:
+
+concurrency: # a newer push cancels the superseded run
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   test:
     uses: bfren/dotnet/.github/workflows/test.yml@main
     with:
       solution: "Mileage.slnx"
+      dotnet-versions: | # global.json pins SDK 11.0.100; 10.0.x supplies the runtime the net10.0 tests run on
+        10.0.x
+        11.0.x
       name: Mileage
-      configuration: Test
-      dotnet-versions: 10.0.x
+      style: false # the build enforces style (EnforceCodeStyleInBuild)
     secrets: inherit

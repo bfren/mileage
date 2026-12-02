@@ -8,14 +8,21 @@
     <Nullable>enable</Nullable>
     <AssemblyName>Mileage.$(MSBuildProjectName.Replace(" ", "_"))</AssemblyName>
     <RootNamespace>Mileage.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <!-- pinned, so a newer SDK can't add rules that fail CI; raise it with the target framework -->
+    <AnalysisLevel>10.0-recommended</AnalysisLevel>
+    <!-- GitHub Actions sets CI=true, so CI fails on any warning; run dotnet build -warnaserror to match it locally -->
+    <TreatWarningsAsErrors Condition="'$(CI)' == 'true'">true</TreatWarningsAsErrors>
+    <!-- a non-exhaustive switch over a union must fail the build, not throw at runtime -->
+    <WarningsAsErrors>$(WarningsAsErrors);CS8509;CS8655</WarningsAsErrors>
   </PropertyGroup>
 
   <!-- Common Packages -->
   <ItemGroup>
     <PackageReference Include="Wrap" />
-    <Using Include="Wrap"/>
-    <Using Include="Wrap.Extensions"/>
-    <Using Include="Wrap.Linq"/>
+    <Using Include="Wrap" />
+    <Using Include="Wrap.Extensions" />
+    <Using Include="Wrap.Linq" />
   </ItemGroup>
 
   <!-- Enable Internal Testing -->
@@ -44,20 +51,20 @@
 
   <!-- Import Files -->
   <ItemGroup Label="Files" Condition="'$(Configuration)'=='Release'">
-    <None Include="$(LicencePath)" Pack="true" PackagePath="/"/>
-    <None Include="$(ReadmePath)" Pack="true" PackagePath="/"/>
+    <None Include="$(LicencePath)" Pack="true" PackagePath="/" />
+    <None Include="$(ReadmePath)" Pack="true" PackagePath="/" />
   </ItemGroup>
 
   <!-- Get Version -->
   <PropertyGroup Label="Version">
-    <MileageVersion>$([System.IO.File]::ReadAllText('$(VersionPath)'))</MileageVersion>
+    <MileageVersion>$([System.IO.File]::ReadAllText('$(VersionPath)').Trim())</MileageVersion>
   </PropertyGroup>
 
   <!-- Package Configuration -->
   <PropertyGroup Label="Package">
     <Authors>bfren</Authors>
     <Company>bfren.dev</Company>
-    <Copyright>Copyright © bfren.dev $([System.DateTime]::Now.ToString(yyyy))</Copyright>
+    <Copyright>Copyright © bfren.dev 2022-$([System.DateTime]::Now.ToString(yyyy))</Copyright>
     <Version>$(MileageVersion)</Version>
     <Description>$(MSBuildProjectName) library</Description>
     <RepositoryUrl>https://github.com/bfren/mileage</RepositoryUrl>
@@ -65,7 +72,7 @@
   </PropertyGroup>
 
   <!-- Documentation -->
-  <PropertyGroup Label="Documentation" Condition="'$(Configuration)'=='Release'">
+  <PropertyGroup Label="Documentation">
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
