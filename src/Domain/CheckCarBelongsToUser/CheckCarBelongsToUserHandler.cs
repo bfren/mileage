@@ -28,7 +28,7 @@ internal sealed class CheckCarBelongsToUserHandler : QueryHandler<CheckCarBelong
 		(Car, Log) = (car, log);
 
 	/// <summary>
-	/// Returns true if the car belongs to the user defined by <paramref name="query"/>
+	/// Return true if the car belongs to the user defined by <paramref name="query"/>
 	/// </summary>
 	/// <param name="query"></param>
 	public override Task<Result<bool>> HandleAsync(CheckCarBelongsToUserQuery query)

@@ -6,12 +6,12 @@ const auth = "jwt";
  * @param {any} token Token value.
  */
 function setAuth(token) {
-	if (token) {
-		localStorage.setItem(auth, "Bearer " + token);
-		setupAjaxAuth();
-	} else {
-		localStorage.clear();
-	}
+    if (token) {
+        localStorage.setItem(auth, "Bearer " + token);
+        setupAjaxAuth();
+    } else {
+        localStorage.clear();
+    }
 }
 
 /**
@@ -19,9 +19,9 @@ function setAuth(token) {
  *
  */
 function setupAjaxAuth() {
-	$.ajaxSetup({
-		beforeSend: (xhr) => {
-			xhr.setRequestHeader("Authorization", localStorage.getItem(auth))
-		}
-	});
+    $.ajaxSetup({
+        beforeSend: (xhr) => {
+            xhr.setRequestHeader("Authorization", localStorage.getItem(auth))
+        }
+    });
 }

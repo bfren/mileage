@@ -73,7 +73,7 @@ internal sealed class SaveJourneyHandler : QueryHandler<SaveJourneyQuery, Journe
 	}
 
 	/// <summary>
-	/// Returns true if <paramref name="carId"/> belongs to <paramref name="userId"/>
+	/// Return true if <paramref name="carId"/> belongs to <paramref name="userId"/>
 	/// </summary>
 	/// <param name="userId"></param>
 	/// <param name="carId"></param>
@@ -86,7 +86,7 @@ internal sealed class SaveJourneyHandler : QueryHandler<SaveJourneyQuery, Journe
 			.IsTrueAsync();
 
 	/// <summary>
-	/// Returns true if <paramref name="placeIds"/> belongs to <paramref name="userId"/>
+	/// Return true if <paramref name="placeIds"/> belongs to <paramref name="userId"/>
 	/// </summary>
 	/// <param name="userId"></param>
 	/// <param name="placeIds"></param>
@@ -106,7 +106,7 @@ internal sealed class SaveJourneyHandler : QueryHandler<SaveJourneyQuery, Journe
 		};
 
 	/// <summary>
-	/// Returns true if <paramref name="rateId"/> belongs to <paramref name="userId"/>
+	/// Return true if <paramref name="rateId"/> belongs to <paramref name="userId"/>
 	/// </summary>
 	/// <param name="userId"></param>
 	/// <param name="rateId"></param>

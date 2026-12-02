@@ -8,7 +8,7 @@ using Mileage.Persistence.Common.Ids;
 namespace Mileage.Domain.CheckCarBelongsToUser;
 
 /// <summary>
-/// Returns true if <paramref name="CarId"/> belongs to <paramref name="UserId"/>
+/// Return true if <paramref name="CarId"/> belongs to <paramref name="UserId"/>
 /// </summary>
 /// <param name="UserId">User ID</param>
 /// <param name="CarId">Car ID</param>

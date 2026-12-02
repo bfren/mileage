@@ -29,7 +29,7 @@ internal sealed class CheckPlacesBelongToUserHandler : QueryHandler<CheckPlacesB
 		(Place, Log) = (place, log);
 
 	/// <summary>
-	/// Returns true if the place belongs to the user defined by <paramref name="query"/>
+	/// Return true if the place belongs to the user defined by <paramref name="query"/>
 	/// </summary>
 	/// <param name="query"></param>
 	public override async Task<Result<bool>> HandleAsync(CheckPlacesBelongToUserQuery query)

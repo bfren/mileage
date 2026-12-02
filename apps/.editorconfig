@@ -4,7 +4,3 @@ file_header_template = Mileage: Apps\nCopyright (c) bfren - licensed under https
 
 # IDE0073: Require file header
 dotnet_diagnostic.IDE0073.severity = error
-
-[*.js]
-indent_style = tab
-indent_size = 4

@@ -8,25 +8,7 @@
 
 The shared bfren .NET rules come from the `dotnet` plugin in [bfren/dotnet](https://github.com/bfren/dotnet), turned on in `.claude/settings.json`. This file adds only what is specific to Mileage.
 
-- The solution is `Mileage.slnx`.
 - Everything targets **net10.0**, built with the .NET 11 SDK pinned in `global.json`. `AnalysisLevel` is `10.0-recommended`: raise it with the target framework.
-- File header: `// Mileage: Journey Tracker` (`Apps` in `apps`, `Unit Tests` in `tests`) / `// Copyright (c) bfren - licensed under https://mit.bfren.dev/2022`.
-- The version of the app is in `Version`.
-
-## Project Structure
-
-```
-/src/
-  ├── Domain/                          # One folder per command or query (e.g. GetCar: query, handler, model)
-  ├── Persistence/                     # Entities, tables, repositories, migrations (Simple.Migrations)
-  ├── Persistence.Common/              # Shared persistence types and functions
-  └── Persistence.Clients.PostgreSql/  # PostgreSQL client
-/apps/
-  ├── WebApp/                          # Razor Pages web app, published as the Docker image
-  └── ConsoleApp/                      # Console app for trying things out
-/tests/
-  └── Tests.Domain/                    # One folder per Domain command or query
-```
 
 ## Configuration and secrets
 

@@ -8,7 +8,7 @@ using Mileage.Persistence.Common.Ids;
 namespace Mileage.Domain.CheckPlacesBelongToUser;
 
 /// <summary>
-/// Returns true if <paramref name="PlaceIds"/> belong to <paramref name="UserId"/>
+/// Return true if <paramref name="PlaceIds"/> belong to <paramref name="UserId"/>
 /// </summary>
 /// <param name="UserId">User ID</param>
 /// <param name="PlaceIds">Place IDs</param>
