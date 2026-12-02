@@ -28,7 +28,7 @@ internal sealed class CheckRateBelongsToUserHandler : QueryHandler<CheckRateBelo
 		(Rate, Log) = (rate, log);
 
 	/// <summary>
-	/// Returns true if the rate belongs to the user defined by <paramref name="query"/>
+	/// Return true if the rate belongs to the user defined by <paramref name="query"/>
 	/// </summary>
 	/// <param name="query"></param>
 	public override Task<Result<bool>> HandleAsync(CheckRateBelongsToUserQuery query)

@@ -8,10 +8,7 @@
 
 The shared bfren .NET rules come from the `dotnet` plugin in [bfren/dotnet](https://github.com/bfren/dotnet), turned on in `.claude/settings.json`. This file adds only what is specific to Mileage.
 
-- The solution is `Mileage.slnx`.
 - Everything targets **net10.0**, built with the .NET 11 SDK pinned in `global.json`. `AnalysisLevel` is `10.0-recommended`: raise it with the target framework.
-- File header: `// Mileage: Journey Tracker` (`Apps` in `apps`, `Unit Tests` in `tests`) / `// Copyright (c) bfren - licensed under https://mit.bfren.dev/2022`.
-- The version of the app is in `Version`.
 
 ## Project Structure
 

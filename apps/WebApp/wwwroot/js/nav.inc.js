@@ -3,8 +3,8 @@
  *
  */
 function closeNavWhenClicked() {
-	$(".navbar-nav .nav-item a").click(function () {
-		$(".navbar-toggler:visible").click();
-	})
+    $(".navbar-nav .nav-item a").click(function () {
+        $(".navbar-toggler:visible").click();
+    })
 }
 ready(closeNavWhenClicked);

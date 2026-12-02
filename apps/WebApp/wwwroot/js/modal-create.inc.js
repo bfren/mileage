@@ -1,13 +1,13 @@
 /**
  * Open the create modal.
- * 
+ *
  * @param {any} url
  */
 function openCreateModal(url) {
-	openModal("#create", url, null, true, () => {
-		setupCreateModalSearch();
-		setupCreateModalUnknown();
-	});
+    openModal("#create", url, null, true, () => {
+        setupCreateModalSearch();
+        setupCreateModalUnknown();
+    });
 }
 
 /**
@@ -15,24 +15,24 @@ function openCreateModal(url) {
  *
  */
 function setupCreateModalSearch() {
-	// save new item on enter
-	$("#create .list-filter").keydown(function (e) {
-		if (e.keyCode == 13) {
-			e.preventDefault();
-		}
-	});
+    // save new item on enter
+    $("#create .list-filter").keydown(function (e) {
+        if (e.keyCode == 13) {
+            e.preventDefault();
+        }
+    });
 
-	// filter as the user types
-	$("#create .list-filter").keyup(function () {
-		// get value from input
-		var value = $(this).val().toString();
+    // filter as the user types
+    $("#create .list-filter").keyup(function () {
+        // get value from input
+        var value = $(this).val().toString();
 
-		// get item list id
-		var filterItems = $(this).data("filter-for");
+        // get item list id
+        var filterItems = $(this).data("filter-for");
 
-		// filter items that match the input value
-		filterModalItems(filterItems, value);
-	});
+        // filter items that match the input value
+        filterModalItems(filterItems, value);
+    });
 }
 
 /**
@@ -40,14 +40,14 @@ function setupCreateModalSearch() {
  *
  */
 function setupCreateModalUnknown() {
-	$(".unknown-toggle").on("change", function () {
-		if ($(this).is(":checked")) {
-			$(".unknown").val("").attr("disabled", true).blur();
-		} else {
-			var value = $(".unknown-value").val();
-			$(".unknown").val(value).removeAttr("disabled").select();
-		}
-	})
+    $(".unknown-toggle").on("change", function () {
+        if ($(this).is(":checked")) {
+            $(".unknown").val("").attr("disabled", true).blur();
+        } else {
+            var value = $(".unknown-value").val();
+            $(".unknown").val(value).removeAttr("disabled").select();
+        }
+    })
 }
 
 /**
@@ -55,16 +55,16 @@ function setupCreateModalUnknown() {
  *
  */
 function setupCreateModalOpen() {
-	$("body").on("click", ".btn-create", function (e) {
-		// don't do whatever the link / button was going to do
-		e.preventDefault();
+    $("body").on("click", ".btn-create", function (e) {
+        // don't do whatever the link / button was going to do
+        e.preventDefault();
 
-		// get info
-		var createUrl = $(this).data("create");
+        // get info
+        var createUrl = $(this).data("create");
 
-		// open modal
-		openCreateModal(createUrl);
-	});
+        // open modal
+        openCreateModal(createUrl);
+    });
 }
 ready(setupCreateModalOpen);
 
@@ -73,6 +73,6 @@ ready(setupCreateModalOpen);
  *
  */
 function setupCreateModalSave() {
-	$("body").on("click", "#create .btn-save", () => $("#create form").submit());
+    $("body").on("click", "#create .btn-save", () => $("#create form").submit());
 }
 ready(setupCreateModalSave);

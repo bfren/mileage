@@ -73,7 +73,7 @@ internal sealed class SaveSettingsHandler : CommandHandler<SaveSettingsCommand>
 	}
 
 	/// <summary>
-	/// Returns true if <paramref name="carId"/> is null or belongs to <paramref name="userId"/>
+	/// Return true if <paramref name="carId"/> is null or belongs to <paramref name="userId"/>
 	/// </summary>
 	/// <param name="carId"></param>
 	/// <param name="userId"></param>
@@ -90,7 +90,7 @@ internal sealed class SaveSettingsHandler : CommandHandler<SaveSettingsCommand>
 		};
 
 	/// <summary>
-	/// Returns true if <paramref name="placeId"/> is null or belongs to <paramref name="userId"/>
+	/// Return true if <paramref name="placeId"/> is null or belongs to <paramref name="userId"/>
 	/// </summary>
 	/// <param name="placeId"></param>
 	/// <param name="userId"></param>
@@ -107,7 +107,7 @@ internal sealed class SaveSettingsHandler : CommandHandler<SaveSettingsCommand>
 		};
 
 	/// <summary>
-	/// Returns true if <paramref name="rateId"/> is null or belongs to <paramref name="userId"/>
+	/// Return true if <paramref name="rateId"/> is null or belongs to <paramref name="userId"/>
 	/// </summary>
 	/// <param name="rateId"></param>
 	/// <param name="userId"></param>

@@ -3,10 +3,10 @@
  *
  */
 function setupChangePasswordUpdateModal() {
-	$("body").on("click", ".change-password", function (e) {
-		e.preventDefault();
-		var changeUrl = $(this).data("change");
-		openUpdateModal(changeUrl, null);
-	});
+    $("body").on("click", ".change-password", function (e) {
+        e.preventDefault();
+        var changeUrl = $(this).data("change");
+        openUpdateModal(changeUrl, null);
+    });
 }
 ready(setupChangePasswordUpdateModal);
