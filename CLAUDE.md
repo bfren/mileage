@@ -11,7 +11,7 @@ The shared bfren .NET rules (build and test, EditorConfig, style checking, layou
 - The solution is `Mileage.slnx`. CI calls the shared `test.yml` with `style: false`, so the build is the only style check.
 - The apps and test projects are excluded from Release builds of the solution, so run tests in Debug.
 - Everything targets **net10.0**, built with the .NET 11 SDK pinned in `global.json`. `AnalysisLevel` is `10.0-recommended`: raise it with the target framework.
-- File header: every C# file starts with the two-line `// Mileage Tracker…` / `// Copyright (c) bfren - licensed under https://mit.bfren.dev/2022` header (IDE0073, an error in `src` and `apps`).
+- File header: every C# file starts with the two-line `// Mileage: …` / `// Copyright (c) bfren - licensed under https://mit.bfren.dev/2022` header (IDE0073, an error in `src` and `apps`).
 - The version of the app is in `Version`.
 
 ## Project Structure

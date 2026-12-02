@@ -1,4 +1,4 @@
-// Mileage Tracker Apps
+// Mileage: Apps
 // Copyright (c) bfren - licensed under https://mit.bfren.dev/2022
 
 using Jeebs.Cqrs;
