@@ -55,7 +55,7 @@
 
   <!-- Get Version -->
   <PropertyGroup Label="Version">
-    <MileageVersion>$([System.IO.File]::ReadAllText('$(VersionPath)'))</MileageVersion>
+    <MileageVersion>$([System.IO.File]::ReadAllText('$(VersionPath)').Trim())</MileageVersion>
   </PropertyGroup>
 
   <!-- Package Configuration -->
