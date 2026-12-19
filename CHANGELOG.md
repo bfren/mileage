@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to Mileage are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+Releases up to 2.0.13 are described in the [GitHub release notes](https://github.com/bfren/mileage/releases).
+
+## [Unreleased]
+
+## [2.0.14] - 2026-12-19
+
+### Changed
+
+- Jeebs is updated to [9.4.6](https://github.com/bfren/jeebs/releases/tag/v9.4.6) and Rnd to [11.0.3](https://github.com/bfren/rnd/releases/tag/v11.0.3) (#365).
+
+### Security
+
+- `Microsoft.Bcl.Cryptography` is updated to 10.0.16, which fixes a high-severity denial of service vulnerability, [CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg) (#363).
+
+[Unreleased]: https://github.com/bfren/mileage/compare/v2.0.14...HEAD
+[2.0.14]: https://github.com/bfren/mileage/compare/v2.0.13...v2.0.14
