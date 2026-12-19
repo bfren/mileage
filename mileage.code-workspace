@@ -12,7 +12,8 @@
             "**/.vs": true
         },
         "[csharp]": {
-            "editor.defaultFormatter": "ms-dotnettools.csharp"
+            "editor.defaultFormatter": "ms-dotnettools.csharp",
+            "editor.rulers": [120]
         }
     }
 }
