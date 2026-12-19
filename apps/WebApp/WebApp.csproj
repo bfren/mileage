@@ -43,6 +43,8 @@
   <ItemGroup>
     <PackageReference Include="Azure.Identity" />
     <PackageReference Include="Jeebs.Mvc.Auth" />
+    <!-- not used directly: replaces the vulnerable 10.0.2 that Jeebs.Mvc.Auth brings in; remove once Jeebs has a patched version (#363) -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
     <PackageReference Include="Wrap.Caching" />
     <PackageReference Include="Wrap.Mvc" />
     <PackageReference Include="NWebsec.AspNetCore.Middleware" />
