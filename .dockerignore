@@ -23,3 +23,5 @@
 **/values.dev.yaml
 LICENSE
 README.md
+# config and secrets, which must never be in the public image (#369)
+**/jeebsconfig*.json
