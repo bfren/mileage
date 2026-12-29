@@ -6,6 +6,10 @@ Releases up to 2.0.13 are described in the [GitHub release notes](https://github
 
 ## [Unreleased]
 
+### Changed
+
+- Jeebs is updated to [9.4.7](https://github.com/bfren/jeebs/releases/tag/v9.4.7), which brings in a patched `Microsoft.Bcl.Cryptography`, so the direct reference to it is removed (#377).
+
 ## [2.0.15] - 2026-12-29
 
 ### Added
