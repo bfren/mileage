@@ -6,9 +6,12 @@ Releases up to 2.0.13 are described in the [GitHub release notes](https://github
 
 ## [Unreleased]
 
+## [2.0.16] - 2026-12-29
+
 ### Changed
 
 - Jeebs is updated to [9.4.7](https://github.com/bfren/jeebs/releases/tag/v9.4.7), which brings in a patched `Microsoft.Bcl.Cryptography`, so the direct reference to it is removed (#377).
+- Npgsql is updated to [11.0.0](https://www.npgsql.org/doc/release-notes/11.0.html) through Jeebs. Remove `Multiplexing` and `Write Coalescing Buffer Threshold Bytes` from your connection string, as they are no longer supported (#377).
 
 ## [2.0.15] - 2026-12-29
 
@@ -35,6 +38,7 @@ Releases up to 2.0.13 are described in the [GitHub release notes](https://github
 
 - `Microsoft.Bcl.Cryptography` is updated to 10.0.16, which fixes a high-severity denial of service vulnerability, [CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg) (#363).
 
-[Unreleased]: https://github.com/bfren/mileage/compare/v2.0.15...HEAD
+[Unreleased]: https://github.com/bfren/mileage/compare/v2.0.16...HEAD
+[2.0.16]: https://github.com/bfren/mileage/compare/v2.0.15...v2.0.16
 [2.0.15]: https://github.com/bfren/mileage/compare/v2.0.14...v2.0.15
 [2.0.14]: https://github.com/bfren/mileage/compare/v2.0.13...v2.0.14
