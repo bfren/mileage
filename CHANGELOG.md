@@ -6,6 +6,8 @@ Releases up to 2.0.13 are described in the [GitHub release notes](https://github
 
 ## [Unreleased]
 
+## [2.0.15] - 2026-12-29
+
 ### Added
 
 - The Docker image is also built for `linux/arm64` (#369).
@@ -13,6 +15,7 @@ Releases up to 2.0.13 are described in the [GitHub release notes](https://github
 ### Changed
 
 - The Docker image is published to `quay.io/bfren/mileage` as well as Docker Hub (#369).
+- Wrap is updated to [1.4.3](https://github.com/bfren/wrap/releases/tag/v1.4.3) and `Microsoft.Bcl.Cryptography` to [11.0.1](https://www.nuget.org/packages/Microsoft.Bcl.Cryptography/11.0.1) (#370).
 
 ### Removed
 
@@ -28,5 +31,6 @@ Releases up to 2.0.13 are described in the [GitHub release notes](https://github
 
 - `Microsoft.Bcl.Cryptography` is updated to 10.0.16, which fixes a high-severity denial of service vulnerability, [CVE-2026-128145](https://github.com/advisories/GHSA-jhxf-6qff-p2jg) (#363).
 
-[Unreleased]: https://github.com/bfren/mileage/compare/v2.0.14...HEAD
+[Unreleased]: https://github.com/bfren/mileage/compare/v2.0.15...HEAD
+[2.0.15]: https://github.com/bfren/mileage/compare/v2.0.14...v2.0.15
 [2.0.14]: https://github.com/bfren/mileage/compare/v2.0.13...v2.0.14
