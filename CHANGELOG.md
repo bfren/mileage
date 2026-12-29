@@ -6,6 +6,18 @@ Releases up to 2.0.13 are described in the [GitHub release notes](https://github
 
 ## [Unreleased]
 
+### Added
+
+- The Docker image is also built for `linux/arm64` (#369).
+
+### Changed
+
+- The Docker image is published to `quay.io/bfren/mileage` as well as Docker Hub (#369).
+
+### Removed
+
+- `ghcr.io/bfren/mileage` is no longer updated: pull from `quay.io/bfren/mileage` or `bfren/mileage` instead (#369).
+
 ## [2.0.14] - 2026-12-19
 
 ### Changed

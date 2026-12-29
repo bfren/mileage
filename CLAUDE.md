@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**Mileage** is a simple mileage tracker and reporting app: users record journeys between places in their cars, with mileage rates, and get annual mileage and expenses reports. It is an ASP.NET Core Razor Pages app built on Jeebs (data, CQRS, auth) and Wrap, storing data in PostgreSQL, and is published as a Docker image (`bfren/mileage`, `ghcr.io/bfren/mileage`) when a release is published.
+**Mileage** is a simple mileage tracker and reporting app: users record journeys between places in their cars, with mileage rates, and get annual mileage and expenses reports. It is an ASP.NET Core Razor Pages app built on Jeebs (data, CQRS, auth) and Wrap, storing data in PostgreSQL, and is published as a Docker image (`quay.io/bfren/mileage`, `bfren/mileage`) when a release is published.
 
 ## Shared rules
 
@@ -13,4 +13,4 @@ The shared bfren .NET rules come from the `dotnet` plugin in [bfren/dotnet](http
 ## Configuration and secrets
 
 - Jeebs reads `jeebsconfig.json` and `jeebsconfig.Production.json`. Secrets go in `jeebsconfig-secrets*.json`, which are gitignored and copied to the output only when they exist, so a clean clone builds and tests without them.
-- The publish workflow deletes the `jeebsconfig*.json` files before building the image, so none of them are in it.
+- `.dockerignore` leaves out every `jeebsconfig*.json` file, so none of them are in the image. The Dockerfile's build fails if one gets through.
